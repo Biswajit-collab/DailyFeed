@@ -1,0 +1,38 @@
+{
+  "model": "gemini-helium",
+  "max_source_age_days": 21,
+  "max_feed_items": 25,
+  "request_timeout_seconds": 30,
+  "output_directory": "content",
+  "push_remote": "origin",
+  "feeds": [
+    {
+      "name": "Databricks Blog",
+      "url": "https://www.databricks.com/blog/feed.xml"
+    },
+    {
+      "name": "Microsoft Azure Blog",
+      "url": "https://azure.microsoft.com/en-us/blog/feed/"
+    }
+  ],
+  "topic_keywords": [
+    "data engineering",
+    "data pipeline",
+    "lakehouse",
+    "databricks",
+    "spark",
+    "data warehouse",
+    "data platform",
+    "analytics engineering",
+    "generative ai",
+    "agentic ai",
+    "ai agent",
+    "agents",
+    "retrieval augmented generation",
+    "vector database",
+    "data governance",
+    "data quality",
+    "fabric",
+    "azure data"
+  ]
+}
