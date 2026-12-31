@@ -1,0 +1,50 @@
+[
+  {
+    "id": "S1",
+    "feed": "Databricks Blog",
+    "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+    "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+    "published": "2026-12-29T20:22:38+00:00",
+    "summary": "Migrating from a legacy data warehouse requires teams to navigate years of accumulated tables, views, stored procedures..."
+  },
+  {
+    "id": "S2",
+    "feed": "Databricks Blog",
+    "title": "Deconstructing Lakebase",
+    "url": "https://www.databricks.com/blog/deconstructing-lakebase",
+    "published": "2026-12-28T23:23:59+00:00",
+    "summary": "This post is adapted from this talk at PGConf.EU 2026. Databricks Lakebase is a fully..."
+  },
+  {
+    "id": "S3",
+    "feed": "Databricks Blog",
+    "title": "Mind the gap between rocket ships and reality",
+    "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+    "published": "2026-12-23T16:00:00+00:00",
+    "summary": "Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens..."
+  },
+  {
+    "id": "S4",
+    "feed": "Databricks Blog",
+    "title": "Multi-AI on Databricks: the 2026 models and how to choose",
+    "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+    "published": "2026-12-21T17:25:00+00:00",
+    "summary": "Multi-AI means using the best model for each job, regardless of which provider builds..."
+  },
+  {
+    "id": "S5",
+    "feed": "Databricks Blog",
+    "title": "Using Lakebase to make Lakebase more reliable",
+    "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+    "published": "2026-12-18T14:21:30+00:00",
+    "summary": "Increasingly, code is written by factories of autonomous agents. When shipping speeds..."
+  },
+  {
+    "id": "S6",
+    "feed": "Databricks Blog",
+    "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+    "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+    "published": "2026-12-18T05:30:30+00:00",
+    "summary": "We're excited to announce the general availability of Search Optimization. It speeds..."
+  }
+]
